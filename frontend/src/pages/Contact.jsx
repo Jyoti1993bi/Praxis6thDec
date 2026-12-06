@@ -61,7 +61,7 @@ export default function Contact() {
               <span className="contact-info-label">EMAIL</span>
               <p>bickyrai6@gmail.com</p>
               <span className="contact-info-label">PHONE</span>
-              <p>+91 7982398266</p>
+              <p>+91 9870108461</p>
               <span className="contact-info-label">CONSULTANCY FOCUS</span>
               <p>Production optimization · Quality · Process improvement · Team coaching</p>
             </div>

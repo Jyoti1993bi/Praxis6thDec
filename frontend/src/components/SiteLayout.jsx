@@ -92,7 +92,7 @@ export default function SiteLayout() {
             <h3>Get in touch</h3>
             <Link to="/contact">Book a consultation</Link>
             <span>bickyrai6@gmail.com</span>
-            <span>+91 7982398266</span>
+            <span>+91 9870108461</span>
           </div>
         </div>
         <div className="container footer-bottom">

@@ -153,8 +153,8 @@ manufacturing-consulting-website/
 Search the project for and replace:
 
 - `Manufacturing Excellence Advisory` with the final business/consultant brand name.
-- `your.email@example.com` with the real professional email address.
-- `+91 XXXXX XXXXX` with the real business phone number.
+- `parveenrai@secureconnects.in` with the real professional email address.
+- `+91 9870108461` with the real business phone number.
 - The generic consultant identity and stock imagery with the consultant's approved portrait and genuine manufacturing photographs.
 - Any service wording that does not accurately describe the consultant's experience or actual scope of work.
 
